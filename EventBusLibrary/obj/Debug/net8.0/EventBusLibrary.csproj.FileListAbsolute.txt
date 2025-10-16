@@ -1,0 +1,12 @@
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/bin/Debug/net8.0/EventBusLibrary.deps.json
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/bin/Debug/net8.0/EventBusLibrary.dll
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/bin/Debug/net8.0/EventBusLibrary.pdb
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.csproj.AssemblyReference.cache
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.AssemblyInfoInputs.cache
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.AssemblyInfo.cs
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.csproj.CoreCompileInputs.cache
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.dll
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/refint/EventBusLibrary.dll
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/EventBusLibrary.pdb
+/Users/sathish/RiderProjects/POC projects/EventBusLibrary/EventBusLibrary/obj/Debug/net8.0/ref/EventBusLibrary.dll

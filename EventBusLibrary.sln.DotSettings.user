@@ -1,0 +1,10 @@
+﻿<wpf:ResourceDictionary xml:space="preserve" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:s="clr-namespace:System;assembly=mscorlib" xmlns:ss="urn:shemas-jetbrains-com:settings-storage-xaml" xmlns:wpf="http://schemas.microsoft.com/winfx/2006/xaml/presentation">
+	<s:String x:Key="/Default/CodeInspection/ExcludedFiles/FilesAndFoldersToSkip2/=7020124F_002D9FFC_002D4AC3_002D8F3D_002DAAB8E0240759_002Ff_003ARecord_002Ecs_002Fl_003A_002E_002E_003F_002E_002E_003F_002E_002E_003FLibrary_003FApplication_0020Support_003FJetBrains_003FRider2025_002E1_003Fresharper_002Dhost_003FSourcesCache_003Fd9677277995708e62f4fdd895f179695db5953fef873388ebb137d2af2ec8e8_003FRecord_002Ecs/@EntryIndexedValue">ForceIncluded</s:String>
+	<s:String x:Key="/Default/Environment/UnitTesting/UnitTestSessionStore/Sessions/=46fdffc0_002D9f05_002D4dd7_002Db4f2_002D7bcc141caddd/@EntryIndexedValue">&lt;SessionState ContinuousTestingMode="0" IsActive="True" Name="ConsumerTest" xmlns="urn:schemas-jetbrains-com:jetbrains-ut-session"&gt;
+  &lt;TestAncestor&gt;
+    &lt;TestId&gt;xUnit::7634263A-8BF9-4848-9830-C26587ACAE16::net8.0::EventBusLibraryTests.ConsumerTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::7634263A-8BF9-4848-9830-C26587ACAE16::net8.0::EventBusLibraryTests.CustomConsumerServiceSelectorTests&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::7634263A-8BF9-4848-9830-C26587ACAE16::net8.0::EventBusLibraryTests.EventBusTest&lt;/TestId&gt;
+    &lt;TestId&gt;xUnit::7634263A-8BF9-4848-9830-C26587ACAE16::net8.0::EventBusLibraryTests.EventBusUtilsTest&lt;/TestId&gt;
+  &lt;/TestAncestor&gt;
+&lt;/SessionState&gt;</s:String></wpf:ResourceDictionary>
