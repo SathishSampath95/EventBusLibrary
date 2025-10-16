@@ -4,6 +4,12 @@
         <TargetFramework>net8.0</TargetFramework>
         <ImplicitUsings>enable</ImplicitUsings>
         <Nullable>enable</Nullable>
+        <IsPackable>true</IsPackable>
+        <PackageId>EventBusLibrary</PackageId>
+        <Version>1.0.0</Version>
+        <Authors>TW</Authors>
+        <Description>Internal library for common utilities and services.</Description>
+        <RepositoryUrl>https://github.com/SathishSampath95/EventBusLibrary</RepositoryUrl>
     </PropertyGroup>
 
     <ItemGroup>
